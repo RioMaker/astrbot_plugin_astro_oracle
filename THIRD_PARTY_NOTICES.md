@@ -34,7 +34,7 @@ Skyfield 使用 Mallama & Hilton 2018，[Computing Apparent Planetary Magnitudes
 
 ## 紫微星名本地研究预览
 
-- 安命历法使用 `lunar-python==1.4.8`，作者 6tail，MIT，来源 <https://github.com/6tail/lunar-python>。原研究预览使用开发依赖；新增 `/紫微星图` 后列入运行依赖，在该图计算时按需导入。
+- 安命历法使用 `lunar-python==1.4.9`，作者 6tail，MIT，来源 <https://github.com/6tail/lunar-python>。原研究预览使用开发依赖；新增 `/紫微星图` 后列入运行依赖，在该图计算时按需导入。
 - 太阳 V 星等基准与距离关系参考 [NRAO 教学资料](https://www.aoc.nrao.edu/~smyers/courses/astro01/L23.html)。月球相位光度参考 Krisciunas & Schaefer 1991, PASP 103, 1033–1039，[论文式 9](https://articles.adsabs.harvard.edu/pdf/1991PASP..103.1033K)，另作观测距离的平方反比修正。独立实现公式，保留估算性质，未将论文或书籍全文纳入插件。
 - 星名和 HIP 的核对参考 Stellarium 中国星空目录；《晋书》《紫微斗数全书》等古籍只作明确注明版本的研究依据。书页核对与候选证据见 [文献核对](docs/ZIWEI_LITERATURE.md)。研究资料保存在忽略目录，不随插件打包。
 
